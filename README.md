@@ -7,7 +7,7 @@
 ### About Me
 - 🎓 **Education:** Diploma in Computer Engineering
 - 🧪 **Focus Areas:** UI Test Automation, REST API Testing, Page Object Model (POM), Cross-Browser Testing & CI/CD
-- 📍 **Location:** Nanded, Maharashtra, India
+- 📍 **Location:** Maharashtra, India
 - 📫 **Contact:** [kautkar.r.v@gmail.com](mailto:kautkar.r.v@gmail.com)
 
 ---
