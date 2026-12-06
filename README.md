@@ -21,7 +21,10 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=14B8A6)
 ![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=14B8A6)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-1E293B?style=for-the-badge&logo=postman&logoColor=14B8A6)
-
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ---
 
 ### Featured SDET Portfolio Projects
@@ -29,6 +32,7 @@
 | Project | Tech Stack & Highlights | Status |
 | :--- | :--- | :--- |
 | [**ecommerce-e2e-ui-framework**](https://github.com/rv-kautkar/ecommerce-e2e-ui-framework) | Playwright, TypeScript, Page Object Model (POM), `@smoke` & `@negative` suites, HTML/Allure reports, GitHub Actions CI | ✅ Live & CI Passing |
+| [**fintech-api-automation-suite**](https://github.com/rv-kautkar/fintech-api-automation-suite) | TypeScript, Playwright API, Zod contracts, OWASP/IDOR security, SQLite ledger checks, Idempotency & double-spend concurrency, Grafana k6 (`p95 < 300ms`), Docker & CI | ✅ Live & CI Passing |
 | **rest-api-automation-suite** | REST API Automation, CRUD & Auth validation, Schema checks, CI integration | 🚧 Uploading Soon |
 | **hybrid-ui-api-sdet** | Combined UI + API hybrid framework with API-driven test setup & unified reporting | 🚧 Uploading Soon |
 
