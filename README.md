@@ -33,7 +33,7 @@
 | :--- | :--- | :--- |
 | [**ecommerce-e2e-ui-framework**](https://github.com/rv-kautkar/ecommerce-e2e-ui-framework) | Playwright, TypeScript, Page Object Model (POM), `@smoke` & `@negative` suites, HTML/Allure reports, GitHub Actions CI | ✅ Live & CI Passing |
 | [**fintech-api-automation-suite**](https://github.com/rv-kautkar/fintech-api-automation-suite) | TypeScript, Playwright API, Zod contracts, OWASP/IDOR security, SQLite ledger checks, Idempotency & double-spend concurrency, Grafana k6 (`p95 < 300ms`), Docker & CI | ✅ Live & CI Passing |
-| [**`hybrid-ui-api-sdet-upgraded`**](https://github.com/rv-kautkar/hybrid-ui-api-sdet-upgraded) | Playwright, TypeScript, API `storageState` auth, Zod contracts, `page.route()` chaos tests, `axe-core` WCAG audits, Docker & sharded Allure CI | 🟢 Live & CI Passing ([Report](https://rv-kautkar.github.io/hybrid-ui-api-sdet-upgraded/)) |
+| [**`hybrid-ui-api-sdet-upgraded`**](https://github.com/rv-kautkar/hybrid-ui-api-sdet-upgraded) | Playwright, TypeScript, API `storageState` auth, Zod contracts, `page.route()` chaos tests, `axe-core` WCAG audits, Docker & sharded Allure CI | ✅ Live & CI Passing ([Report](https://rv-kautkar.github.io/hybrid-ui-api-sdet-upgraded/)) |
 | **hybrid-ui-api-sdet** | Combined UI + API hybrid framework with API-driven test setup & unified reporting | 🚧 Uploading Soon |
 
 ---
