@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Mission Loadout Tech Stack">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0418" />
+      <stop offset="100%" stop-color="#070211" />
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FF2A85" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFB800" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="262" rx="16" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.5" />
+
+  <rect x="20" y="18" width="278" height="228" rx="12" fill="#120724" stroke="#00F5D4" stroke-opacity="0.45" stroke-width="1.3" />
+  <rect x="36" y="18" width="90" height="3" rx="1.5" fill="#00F5D4" />
+  <text x="36" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#00F5D4">01 // CORE &amp; AUTOMATION</text>
+  <line x1="36" y1="58" x2="282" y2="58" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+  <text x="36" y="84" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">TypeScript</text><text x="282" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Strict Typed E2E</text><rect x="36" y="92" width="246" height="4" rx="2" fill="#251342" /><rect x="36" y="92" width="231" height="4" rx="2" fill="#00F5D4" fill-opacity="0.88" />
+  <text x="36" y="125" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">JavaScript (ESM)</text><text x="282" y="125" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Tooling &amp; CLI</text><rect x="36" y="133" width="246" height="4" rx="2" fill="#251342" /><rect x="36" y="133" width="226" height="4" rx="2" fill="#00F5D4" fill-opacity="0.88" />
+  <text x="36" y="166" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Playwright</text><text x="282" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">UI, API &amp; Fixtures</text><rect x="36" y="174" width="246" height="4" rx="2" fill="#251342" /><rect x="36" y="174" width="236" height="4" rx="2" fill="#00F5D4" fill-opacity="0.88" />
+  <text x="36" y="207" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Node.js</text><text x="282" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Runtime &amp; Scripts</text><rect x="36" y="215" width="246" height="4" rx="2" fill="#251342" /><rect x="36" y="215" width="216" height="4" rx="2" fill="#00F5D4" fill-opacity="0.88" />
+
+  <rect x="314" y="18" width="278" height="228" rx="12" fill="#120724" stroke="#FFB800" stroke-opacity="0.45" stroke-width="1.3" />
+  <rect x="330" y="18" width="90" height="3" rx="1.5" fill="#FFB800" />
+  <text x="330" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#FFB800">02 // API, DATA &amp; PERF</text>
+  <line x1="330" y1="58" x2="576" y2="58" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+  <text x="330" y="84" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">REST APIs</text><text x="576" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Auth &amp; Concurrency</text><rect x="330" y="92" width="246" height="4" rx="2" fill="#251342" /><rect x="330" y="92" width="231" height="4" rx="2" fill="#FFB800" fill-opacity="0.88" />
+  <text x="330" y="125" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Zod Schemas</text><text x="576" y="125" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Contract Guards</text><rect x="330" y="133" width="246" height="4" rx="2" fill="#251342" /><rect x="330" y="133" width="221" height="4" rx="2" fill="#FFB800" fill-opacity="0.88" />
+  <text x="330" y="166" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">SQLite</text><text x="576" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Ledger Validation</text><rect x="330" y="174" width="246" height="4" rx="2" fill="#251342" /><rect x="330" y="174" width="211" height="4" rx="2" fill="#FFB800" fill-opacity="0.88" />
+  <text x="330" y="207" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Grafana k6</text><text x="576" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">p95 Load Testing</text><rect x="330" y="215" width="246" height="4" rx="2" fill="#251342" /><rect x="330" y="215" width="209" height="4" rx="2" fill="#FFB800" fill-opacity="0.88" />
+
+  <rect x="608" y="18" width="278" height="228" rx="12" fill="#120724" stroke="#FF2A85" stroke-opacity="0.45" stroke-width="1.3" />
+  <rect x="624" y="18" width="90" height="3" rx="1.5" fill="#FF2A85" />
+  <text x="624" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#FF2A85">03 // SECURITY &amp; CHAOS</text>
+  <line x1="624" y1="58" x2="870" y2="58" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+  <text x="624" y="84" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">OWASP / IDOR</text><text x="870" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Access Probes</text><rect x="624" y="92" width="246" height="4" rx="2" fill="#251342" /><rect x="624" y="92" width="216" height="4" rx="2" fill="#FF2A85" fill-opacity="0.88" />
+  <text x="624" y="125" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">page.route()</text><text x="870" y="125" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Network Chaos</text><rect x="624" y="133" width="246" height="4" rx="2" fill="#251342" /><rect x="624" y="133" width="228" height="4" rx="2" fill="#FF2A85" fill-opacity="0.88" />
+  <text x="624" y="166" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">axe-core</text><text x="870" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">WCAG Audits</text><rect x="624" y="174" width="246" height="4" rx="2" fill="#251342" /><rect x="624" y="174" width="218" height="4" rx="2" fill="#FF2A85" fill-opacity="0.88" />
+  <text x="624" y="207" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">API-to-DOM</text><text x="870" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">PII Leak Scanner</text><rect x="624" y="215" width="246" height="4" rx="2" fill="#251342" /><rect x="624" y="215" width="226" height="4" rx="2" fill="#FF2A85" fill-opacity="0.88" />
+
+  <rect x="902" y="18" width="278" height="228" rx="12" fill="#120724" stroke="#FF6B4A" stroke-opacity="0.45" stroke-width="1.3" />
+  <rect x="918" y="18" width="90" height="3" rx="1.5" fill="#FF6B4A" />
+  <text x="918" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#FF6B4A">04 // CI/CD &amp; INFRA</text>
+  <line x1="918" y1="58" x2="1164" y2="58" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1" />
+  <text x="918" y="84" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">GitHub Actions</text><text x="1164" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Sharded Pipelines</text><rect x="918" y="92" width="246" height="4" rx="2" fill="#251342" /><rect x="918" y="92" width="226" height="4" rx="2" fill="#FF6B4A" fill-opacity="0.88" />
+  <text x="918" y="125" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Docker</text><text x="1164" y="125" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Containerized Runs</text><rect x="918" y="133" width="246" height="4" rx="2" fill="#251342" /><rect x="918" y="133" width="211" height="4" rx="2" fill="#FF6B4A" fill-opacity="0.88" />
+  <text x="918" y="166" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Allure Reports</text><text x="1164" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Traceable Proofs</text><rect x="918" y="174" width="246" height="4" rx="2" fill="#251342" /><rect x="918" y="174" width="223" height="4" rx="2" fill="#FF6B4A" fill-opacity="0.88" />
+  <text x="918" y="207" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Git &amp; GH Pages</text><text x="1164" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#A999C2">Automated Deploys</text><rect x="918" y="215" width="246" height="4" rx="2" fill="#251342" /><rect x="918" y="215" width="231" height="4" rx="2" fill="#FF6B4A" fill-opacity="0.88" />
+</svg>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Active R&amp;D and Engineering Standards">
+  <defs>
+    <linearGradient id="docBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C051A" />
+      <stop offset="100%" stop-color="#070211" />
+    </linearGradient>
+    <linearGradient id="rdGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#220A3D" />
+      <stop offset="50%" stop-color="#17082D" />
+      <stop offset="100%" stop-color="#110926" />
+    </linearGradient>
+    <linearGradient id="docBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB800" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#FF2A85" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.6" />
+    </linearGradient>
+    <style>
+      .blink { animation: blinkDot 1.6s ease-in-out infinite; }
+      @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="266" rx="16" fill="url(#docBg)" stroke="url(#docBorder)" stroke-width="1.5" />
+
+  <!-- Top Active R&D Strip -->
+  <rect x="20" y="18" width="1160" height="48" rx="10" fill="url(#rdGrad)" stroke="#FF2A85" stroke-opacity="0.6" stroke-width="1.2" />
+  <circle cx="42" cy="42" r="4.5" fill="#00F5D4" class="blink" />
+  <rect x="56" y="29" width="146" height="26" rx="5" fill="#FF2A85" fill-opacity="0.2" stroke="#FF2A85" stroke-opacity="0.7" stroke-width="1" />
+  <text x="129" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.2" fill="#FF66AA">ACTIVE BUILD</text>
+  <text x="216" y="47" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">flaky-test-detective</text>
+  <line x1="398" y1="31" x2="398" y2="53" stroke="#FF2A85" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="414" y="46.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#D5C8E8">JS ESM Telemetry  •  Error Fingerprinting  •  10-Run Flake Scoring  •  4-State Quarantine CI</text>
+
+  <!-- 2x2 Engineering Standards Tiles -->
+  <!-- Tile 1 -->
+  <rect x="20" y="82" width="572" height="78" rx="11" fill="#130826" stroke="#00F5D4" stroke-opacity="0.38" stroke-width="1.1" />
+  <rect x="20" y="94" width="4" height="54" rx="2" fill="#00F5D4" />
+  <text x="38" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#00F5D4">01 // CONTRACT &amp; SECURITY FIRST</text>
+  <text x="38" y="131" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#DDD3ED">Strict Zod payload validation, IDOR authorization probes, and double-spend</text>
+  <text x="38" y="149" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#B5A6CC">race-condition tests on SQLite-backed financial ledgers.</text>
+
+  <!-- Tile 2 -->
+  <rect x="608" y="82" width="572" height="78" rx="11" fill="#130826" stroke="#FFB800" stroke-opacity="0.38" stroke-width="1.1" />
+  <rect x="608" y="94" width="4" height="54" rx="2" fill="#FFB800" />
+  <text x="626" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#FFB800">02 // NETWORK CHAOS &amp; RECOVERY</text>
+  <text x="626" y="131" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#DDD3ED">Using Playwright page.route() to inject latency, 5xx errors, and malformed</text>
+  <text x="626" y="149" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#B5A6CC">responses so UI fallbacks are verified before production.</text>
+
+  <!-- Tile 3 -->
+  <rect x="20" y="172" width="572" height="78" rx="11" fill="#130826" stroke="#FF2A85" stroke-opacity="0.38" stroke-width="1.1" />
+  <rect x="20" y="184" width="4" height="54" rx="2" fill="#FF2A85" />
+  <text x="38" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#FF2A85">03 // PRIVACY &amp; ACCESSIBILITY GATES</text>
+  <text x="38" y="221" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#DDD3ED">Automated WCAG compliance via axe-core paired with real-time API-to-DOM</text>
+  <text x="38" y="239" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#B5A6CC">PII leak detection instead of relying on manual spot checks.</text>
+
+  <!-- Tile 4 -->
+  <rect x="608" y="172" width="572" height="78" rx="11" fill="#130826" stroke="#FF6B4A" stroke-opacity="0.38" stroke-width="1.1" />
+  <rect x="608" y="184" width="4" height="54" rx="2" fill="#FF6B4A" />
+  <text x="626" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#FF6B4A">04 // DETERMINISTIC CI/CD PIPELINES</text>
+  <text x="626" y="221" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#DDD3ED">Containerized Docker runs and sharded GitHub Actions workflows publishing</text>
+  <text x="626" y="239" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" fill="#B5A6CC">traceable Allure and Playwright HTML reports automatically.</text>
+</svg>
