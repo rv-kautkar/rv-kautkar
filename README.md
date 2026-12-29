@@ -1,81 +1,48 @@
-<div align="center">
-  <img src="./assets/gta6-header.svg" width="100%" alt="R. V. Kautkar - SDET & Test Automation Header" />
-</div>
+# Hi, I'm R. V. Kautkar
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rv-kautkar">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF2A85?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0E0620" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kautkar.r.v@gmail.com">
-    <img src="https://img.shields.io/badge/Email-kautkar.r.v%40gmail.com-FF6B4A?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=0E0620" alt="Email" />
-  </a>
-  <a href="https://github.com/rv-kautkar">
-    <img src="https://img.shields.io/badge/Playwright_101-Certified_%7C_P101--LBXSQ9-00B4D8?style=for-the-badge&logo=playwright&logoColor=FFFFFF&labelColor=0E0620" alt="Playwright 101 Certified" />
-  </a>
-</p>
+**Aspiring SDET / QA Automation Engineer** | Building scalable E2E UI, REST API & Hybrid Test Automation Frameworks
 
-<br/>
+---
 
-<div align="center">
-  <img src="./assets/section-missions.svg" width="100%" alt="Active Systems & Frameworks" />
-</div>
+### About Me
+- 🎓 **Education:** Diploma in Computer Engineering
+- 🧪 **Focus Areas:** UI Test Automation, REST API Testing, Page Object Model (POM), Cross-Browser Testing & CI/CD
+- 📍 **Location:** Maharashtra, India
+- 📫 **Contact:** [kautkar.r.v@gmail.com](mailto:kautkar.r.v@gmail.com)
 
-<p align="center">
-  <a href="https://github.com/rv-kautkar/ghost-payload">
-    <img src="./assets/card-ghost-payload.svg" width="48.5%" alt="ghost-payload - API-to-DOM Leak Detector" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rv-kautkar/fintech-api-automation-suite">
-    <img src="./assets/card-fintech-api.svg" width="48.5%" alt="fintech-api-automation-suite - FinTech API, Security & Load" />
-  </a>
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/rv-kautkar/hybrid-ui-api-sdet-upgraded">
-    <img src="./assets/card-hybrid-sdet.svg" width="48.5%" alt="hybrid-ui-api-sdet-upgraded - Full-Stack Hybrid & Chaos" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rv-kautkar/shopflow-e2e-playwright">
-    <img src="./assets/card-shopflow-e2e.svg" width="48.5%" alt="shopflow-e2e-playwright - Scalable E-Commerce E2E" />
-  </a>
-</p>
+### Tech Stack & Tools
 
-<p align="center">
-  <a href="https://rv-kautkar.github.io/fintech-api-automation-suite/">
-    <img src="https://img.shields.io/badge/Live_Report-FinTech_API_Suite-00B4D8?style=flat-square&logo=githubpages&logoColor=FFFFFF&labelColor=0E0620" alt="FinTech Live Report" />
-  </a>
-  &nbsp;
-  <a href="https://rv-kautkar.github.io/hybrid-ui-api-sdet-upgraded/">
-    <img src="https://img.shields.io/badge/Live_Report-Hybrid_Chaos_Suite-FFB800?style=flat-square&logo=githubpages&logoColor=FFFFFF&labelColor=0E0620" alt="Hybrid Chaos Live Report" />
-  </a>
-  &nbsp;
-  <a href="https://rv-kautkar.github.io/shopflow-e2e-playwright/">
-    <img src="https://img.shields.io/badge/Live_Report-ShopFlow_E2E_Suite-FF2A85?style=flat-square&logo=githubpages&logoColor=FFFFFF&labelColor=0E0620" alt="ShopFlow Live Report" />
-  </a>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-0D9488?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=for-the-badge&logo=javascript&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-115E59?style=for-the-badge&logo=playwright&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-134E4A?style=for-the-badge&logo=node.js&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=14B8A6)
+![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=14B8A6)
+![REST APIs](https://img.shields.io/badge/REST_APIs-1E293B?style=for-the-badge&logo=postman&logoColor=14B8A6)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+---
 
-<br/>
+### Featured SDET Portfolio Projects
 
-<div align="center">
-  <img src="./assets/section-loadout.svg" width="100%" alt="Mission Loadout & Tech Stack" />
-</div>
+| Project | Tech Stack & Highlights | Status |
+| :--- | :--- | :--- |
+| [**shopflow-e2e-playwright**](https://github.com/rv-kautkar/shopflow-e2e-playwright) | Playwright, TypeScript, Page Object Model (POM), custom fixtures, `@smoke` & `@regression` suites (13 E2E specs), HTML/Allure reports, GitHub Actions CI | ✅ Live & CI Passing ([Report](https://rv-kautkar.github.io/shopflow-e2e-playwright/)) |
+| [**fintech-api-automation-suite**](https://github.com/rv-kautkar/fintech-api-automation-suite) | TypeScript, Playwright API, Zod contracts, OWASP/IDOR security, SQLite ledger checks, Idempotency & double-spend concurrency, Grafana k6 (`p95 < 300ms`), Docker & CI | ✅ Live & CI Passing |
+| [**hybrid-ui-api-sdet-upgraded**](https://github.com/rv-kautkar/hybrid-ui-api-sdet-upgraded) | Playwright, TypeScript, API `storageState` auth, Zod contracts, `page.route()` chaos tests, `axe-core` WCAG audits, Docker & sharded Allure CI | ✅ Live & CI Passing ([Report](https://rv-kautkar.github.io/hybrid-ui-api-sdet-upgraded/)) |
 
-<div align="center">
-  <img src="./assets/gta6-loadout.svg" width="100%" alt="Tech Stack Loadout HUD" />
-</div>
 
-<br/>
+---
 
-<div align="center">
-  <img src="./assets/section-doctrine.svg" width="100%" alt="Active R&D & Engineering Standards" />
-</div>
+### Core QA & Automation Practices
+- **Architecture:** Clean Page Object Model (POM), modular test data, and custom Playwright fixtures
+- **Test Design:** Positive, negative, boundary, and end-to-end user journey coverage
+- **CI/CD & Reporting:** Automated GitHub Actions pipelines with cross-browser execution and HTML/Allure test reports
 
-<div align="center">
-  <img src="./assets/gta6-doctrine.svg" width="100%" alt="Engineering Standards & Active Build" />
-</div>
+---
 
-<br/>
-
-<div align="center">
-  <img src="./assets/gta6-footer.svg" width="100%" alt="R. V. Kautkar Footer" />
-</div>
+*© 2026 R. V. Kautkar • Open to QA Automation / SDET opportunities*
